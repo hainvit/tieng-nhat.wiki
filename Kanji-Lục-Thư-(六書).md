@@ -105,3 +105,4 @@ Vốn là không có chữ, mượn thanh để gửi sự, biến thành âm v�
 
 # Tham khảo
 * https://japo.vn/contents/doi-song/bon-mua/32304.html
+* https://chinese.com.vn/tong-hop-luc-thu-chu-tuong-hinh-chi-su-hoi-y-chuyen-chu-gia-ta-hai-thanh.html
